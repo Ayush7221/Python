@@ -1,0 +1,5 @@
+# f = open("demo.txt","w")
+f = open("demo.txt","a")
+# f.write("I want to learn java after Python.")
+f.write("\n After one weeks.")
+f.close()

@@ -1,0 +1,10 @@
+name="Ayush"
+age=20
+height=5.6
+old=False
+a=None
+print(type(name))
+print(type(age))
+print(type(height))
+print(type(old))
+print(type(a))
